@@ -1,0 +1,14 @@
+{
+  "name": "seip-test-repo",
+  "version": "1.0.0",
+  "description": "Test repository for SEIP metrics",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts"
+  },
+  "keywords": ["seip", "metrics", "testing"],
+  "author": "armyknife-docs",
+  "license": "MIT"
+}
